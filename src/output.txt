@@ -1,0 +1,3 @@
+FAILED: Sara Sobaseki | BASIC | Insufficient deposit (Required: $1207.5)
+FAILED: Donald Du Annes | DELUXE | Insufficient deposit (Required: $1480.5)
+FAILED: Renee Angymonne | BASIC | Insufficient deposit (Required: $325.0)
